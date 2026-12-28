@@ -13,13 +13,16 @@ I joined as an intern and moved into a full-time role after six months. As a tea
 - Rebuilt a city directory with live search across **30 categories and 600 subcategories**. Added listing approvals and an advertising dashboard.
 - Integrated PhonePe payments with verifiable PDF receipts and managed Ubuntu VPS deployments, SSL certificates and backups.
 
-### Selected projects
+### Client work at BiZONANCE
 
-| Project | What I built |
-| :--- | :--- |
-| **Sikhiya Saathi** · Smart India Hackathon 2025 | An offline learning app for rural students that syncs in the background when connectivity returns. |
-| **ProjectHub** | A MERN marketplace with project approvals, Razorpay checkout and digital delivery. |
-| **[Personal portfolio](https://vedantkhedkar.in)** | A Next.js site with three themes, a separate admin dashboard and an AI chatbot that answers questions using uploaded content. |
+**P. R. Pote Patil Colleges** · Next.js, PostgreSQL  
+I built and launched three websites for the Architecture, Agriculture and Ayurved colleges. I migrated faculty profiles and event records, then added dashboards so staff could manage galleries, webinars and announcements.
+
+**B. R. Harne Group** · Next.js, PostgreSQL  
+I host and maintain four college websites covering Ayurved, Pharmacy, Physiotherapy and Nursing. I manage technical SEO, admissions pages, merit lists, fee details and attendance sheets.
+
+**MPTM Amravati** · Next.js, Node.js, PostgreSQL, PhonePe  
+I built and deployed the APIs behind the website and admin dashboard, integrated PhonePe payments and added verifiable PDF receipts and referral-based accounts.
 
 ### Education & certification
 
