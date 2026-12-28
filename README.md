@@ -13,6 +13,17 @@ I joined as an intern and moved into a full-time role after six months. As a tea
 - Built REST APIs, integrated payment gateways and improved web performance and technical SEO.
 - Managed Ubuntu VPS deployments with Nginx and PM2, along with SSL certificates and backups.
 
+### Client work at BiZONANCE
+
+**P. R. Pote Patil Colleges** · Next.js, PostgreSQL  
+I built and launched three websites for the Architecture, Agriculture and Ayurved colleges. I migrated faculty profiles and event records, then added dashboards so staff could manage galleries, webinars and announcements.
+
+**B. R. Harne Group** · Next.js, PostgreSQL  
+I host and maintain four college websites covering Ayurved, Pharmacy, Physiotherapy and Nursing. I manage technical SEO, admissions pages, merit lists, fee details and attendance sheets.
+
+**MPTM Amravati** · Next.js, Node.js, PostgreSQL, PhonePe  
+I built and deployed the APIs behind the website and admin dashboard, integrated PhonePe payments and added verifiable PDF receipts and referral-based accounts.
+
 ### Education & certification
 
 **B.Tech in Computer Science and Engineering** · GH Raisoni University, Amravati · 2022–2026  
