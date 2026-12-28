@@ -9,20 +9,9 @@ I’m a full-stack developer in **Amravati, India**. I build web and mobile appl
 **BiZONANCE India Pvt. Ltd.** · Full Stack Developer · December 2025–present  
 I joined as an intern and moved into a full-time role after six months. As a team lead, I helped teammates set up Git workflows, debug issues and deploy their work.
 
-- Delivered features across **15+ client and internal projects**, including HR software for attendance and payroll, a careers portal and college websites with content management dashboards.
-- Rebuilt a city directory with live search across **30 categories and 600 subcategories**. Added listing approvals and an advertising dashboard.
-- Integrated PhonePe payments with verifiable PDF receipts and managed Ubuntu VPS deployments, SSL certificates and backups.
-
-### Client work at BiZONANCE
-
-**P. R. Pote Patil Colleges** · Next.js, PostgreSQL  
-I built and launched three websites for the Architecture, Agriculture and Ayurved colleges. I migrated faculty profiles and event records, then added dashboards so staff could manage galleries, webinars and announcements.
-
-**B. R. Harne Group** · Next.js, PostgreSQL  
-I host and maintain four college websites covering Ayurved, Pharmacy, Physiotherapy and Nursing. I manage technical SEO, admissions pages, merit lists, fee details and attendance sheets.
-
-**MPTM Amravati** · Next.js, Node.js, PostgreSQL, PhonePe  
-I built and deployed the APIs behind the website and admin dashboard, integrated PhonePe payments and added verifiable PDF receipts and referral-based accounts.
+- Contributed to **20+ live projects**, from gathering requirements to deployment and ongoing maintenance.
+- Built REST APIs, integrated payment gateways and improved web performance and technical SEO.
+- Managed Ubuntu VPS deployments with Nginx and PM2, along with SSL certificates and backups.
 
 ### Education & certification
 
