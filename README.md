@@ -2,37 +2,46 @@
 
 ## About me
 
-I’m a full-stack developer based in **Amravati, India**. I build software for the everyday work behind a business, from following up on a lead to renewing a gym membership.
+I’m a full-stack developer in **Amravati, India**. I build web and mobile applications with Next.js, React Native, Node.js and PostgreSQL. I also manage the servers that keep them running.
 
-### Experience & education
+### Experience
 
-**BiZONANCE India Pvt. Ltd.** · Software Developer  
-After a six-month internship, I joined the team full-time. I work with clients to define requirements, build and deploy web applications, and maintain them after launch.
+**BiZONANCE India Pvt. Ltd.** · Full Stack Developer · December 2025–present  
+I joined as an intern and moved into a full-time role after six months. As a team lead, I helped teammates set up Git workflows, debug issues and deploy their work.
 
-**B.Tech in Computer Science & Engineering** · G H Raisoni University, Amravati
+- Delivered features across **15+ client and internal projects**, including HR software for attendance and payroll, a careers portal and college websites with content management dashboards.
+- Rebuilt a city directory with live search across **30 categories and 600 subcategories**. Added listing approvals and an advertising dashboard.
+- Integrated PhonePe payments with verifiable PDF receipts and managed Ubuntu VPS deployments, SSL certificates and backups.
 
-### What I build
+### Selected projects
 
-- **SaaS, ERP and CRM applications** that connect sales, inventory, invoices and payments.
-- **REST APIs and payment integrations** for web and mobile applications.
-- **Business websites** with content management, technical SEO and performance improvements.
+| Project | What I built |
+| :--- | :--- |
+| **Sikhiya Saathi** · Smart India Hackathon 2025 | An offline learning app for rural students that syncs in the background when connectivity returns. |
+| **ProjectHub** | A MERN marketplace with project approvals, Razorpay checkout and digital delivery. |
+| **[Personal portfolio](https://vedantkhedkar.in)** | A Next.js site with three themes, a separate admin dashboard and an AI chatbot that answers questions using uploaded content. |
+
+### Education & certification
+
+**B.Tech in Computer Science and Engineering** · GH Raisoni University, Amravati · 2022–2026  
+Oracle Cloud Infrastructure (OCI) Certified Developer Professional
 
 ## Technical skills
 
 | Area | Tools | Technologies |
 | :--- | :--- | :--- |
-| **Languages** | <img height="30" alt="Languages" src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&theme=dark"> | JavaScript, TypeScript, Python, C, C++ |
-| **Web** | <img height="30" alt="Web" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap&theme=dark"> | React, Next.js, Tailwind CSS, HTML, CSS, Bootstrap |
-| **Backend** | <img height="30" alt="Backend" src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"> | Node.js, Express, NextAuth, JWT |
+| **Languages** | <img height="30" alt="Languages" src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&theme=dark"> | JavaScript, TypeScript, Python, SQL, C, C++ |
+| **Web** | <img height="30" alt="Web" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap&theme=dark"> | React, Next.js, Tailwind CSS, GSAP, Framer Motion, Three.js |
+| **Backend** | <img height="30" alt="Backend" src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"> | Node.js, Express, REST APIs, NextAuth, JWT, Clerk |
 | **Databases** | <img height="30" alt="Databases" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark"> | PostgreSQL, Neon, MongoDB, MySQL |
 | **ORM / ODM** | <img height="30" alt="ORM / ODM" src="https://skillicons.dev/icons?i=prisma,mongodb&theme=dark"> | Prisma, Mongoose |
 | **Mobile** | <img height="30" alt="Mobile" src="https://skillicons.dev/icons?i=react&theme=dark"> | React Native, Expo |
-| **Deployment** | <img height="30" alt="Deployment" src="https://skillicons.dev/icons?i=linux,nginx,vercel&theme=dark"> | Linux, Nginx, PM2, Vercel |
+| **Deployment** | <img height="30" alt="Deployment" src="https://skillicons.dev/icons?i=linux,nginx,vercel&theme=dark"> | Ubuntu, Nginx, PM2, Docker, Vercel, GitHub Actions |
 | **Tools** | <img height="30" alt="Tools" src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark"> | Git, GitHub, VS Code, Postman, Figma |
 
 ### Currently exploring
 
-I’m studying system design and cloud infrastructure, and exploring how AI can turn client notes into draft project requirements.
+I’m exploring system design for SaaS, ERP and CRM applications, cloud deployment on OCI, and AI integrations for content management.
 
 ## GitHub activity
 
